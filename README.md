@@ -113,7 +113,7 @@ The top section provides key retail performance metrics like Total Sales, Profit
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/Mayank230604/Dynamic_Retail_Dashboard.git
+   git clone https://github.com/mayankadeva/Dynamic_Retail_Dashboard.git
    ```
 
 2. **Open** `Dashboard.xlsx` in Microsoft Excel.
@@ -126,7 +126,7 @@ The top section provides key retail performance metrics like Total Sales, Profit
 
 ## 💼 About the Creator
 
-👨‍💻 **[Mayank Adeva](https://github.com/Mayank230604)**
+👨‍💻 **[Mayank Adeva](https://github.com/mayankadeva)**
 A passionate **Data Enthusiast & Software Developer**, crafting powerful Excel solutions and analytical dashboards that convert data into actionable insights.
 
 > *“Data doesn’t speak — until you make it visual.”*
